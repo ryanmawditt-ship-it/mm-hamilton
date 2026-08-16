@@ -49,9 +49,9 @@ window.MM = {
 
   /* --- socials. Drop in the real URLs and the icons appear. --------------- */
   social: {
-    facebook:  "",   // e.g. https://facebook.com/mmhamilton
-    instagram: "",
-    linkedin:  ""
+    facebook:  "https://www.facebook.com/profile.php?id=61585010603472",
+    instagram: "https://www.instagram.com/mmhamilton__",
+    linkedin:  ""    // not created yet. Paste the URL here and the icon appears.
   },
 
   openMessage: "We're open. Come and see us."
