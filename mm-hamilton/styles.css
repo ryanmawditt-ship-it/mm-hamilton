@@ -544,3 +544,21 @@ p{margin:0 0 1.05em}
   .band__cap{font-size:.63rem; letter-spacing:.12em; padding:40px 16px 12px}
   .tagline{margin-bottom:.55em}
 }
+
+/* ===========================================================================
+   CLOSING CTA
+   =========================================================================== */
+.closer{background:var(--accent); color:var(--accent-ink); padding:clamp(46px,6vw,72px) 0}
+.closer__inner{display:flex; flex-wrap:wrap; gap:26px; align-items:center; justify-content:space-between}
+.closer h2{margin:0 0 .2em; font-size:clamp(1.9rem,5vw,3rem)}
+.closer p{margin:0; font-weight:500; opacity:.82}
+.closer__cta{display:flex; flex-wrap:wrap; gap:11px}
+.closer .btn--solid{background:var(--ink); color:#fff}
+.closer .btn--solid:hover{background:#1c1c1d}
+.closer .btn--ghost{border-color:var(--accent-ink); color:var(--accent-ink)}
+.closer .btn--ghost:hover{background:var(--accent-ink); color:var(--accent)}
+@media (max-width:767px){
+  .closer__inner{flex-direction:column; align-items:flex-start; gap:20px}
+  .closer__cta{width:100%; flex-direction:column}
+  .closer__cta .btn{width:100%}
+}

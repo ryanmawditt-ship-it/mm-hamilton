@@ -30,6 +30,7 @@
   attr('footPhone', 'href', telHref);
   attr('footEmail', 'href', 'mailto:' + C.branchEmail);
   attr('mapBtn', 'href', mapHref);
+  attr('closeMap', 'href', mapHref);
   attr('barCall', 'href', telHref);
   attr('barDir', 'href', mapHref);
 
